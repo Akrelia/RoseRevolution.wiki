@@ -1,1 +1,3 @@
-Welcome to the RoseRevolution wiki.
+Welcome to the RoseRevolution wiki
+
+Voir [Comment contribuer](./Contribuer)
